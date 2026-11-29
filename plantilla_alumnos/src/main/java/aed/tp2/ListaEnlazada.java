@@ -108,7 +108,7 @@ public class ListaEnlazada<T> {
     // O(n)
     public void modificarPosicion(int indice, T elem) {
         Nodo actual = primero; // O(1)
-        for (int j = 0; j < indice; j++){ // indice iteraciones, peor caso O(n)
+        for (int j = 0; j < indice; j++){ // i iteraciones, peor caso O(n)
             if (actual != null){ // O(1)
                 actual = actual.sig; // O(1)
             }
